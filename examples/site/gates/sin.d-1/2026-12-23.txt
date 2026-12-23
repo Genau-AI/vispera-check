@@ -1,0 +1,6 @@
+vispera-gate-v1
+gate_id=sin.d-1
+gate=2026-12-23T09:00-06:00
+deadline=2026-12-23T09:00-06:00
+example.planta-0a1b2c3d.serie-00000001 2026-12-24 forecast 2f526330c78628fb8b36ec18846177d65df7a262974e6da566f738823508509f
+example.planta-0a1b2c3d.serie-00000002 2026-12-24 forecast 60f21542a747dd382f63b7f1bcbc46df2247feb61ddea9eb8294b7f092f03abc

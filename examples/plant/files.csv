@@ -1,0 +1,2 @@
+series_id,target,tz,source,file_name,file_sha256,file_size,sent_at,audience
+example.planta-0a1b2c3d.serie-00000002,2026-12-24,America/Mexico_City,forecast,order-2026-12-24.csv,4a2da20c87b6ccb019d8bf0bc23a47b1c8e117f64ebff9cc9850b06bfe12ca05,48,2026-12-23T13:35:00+00:00,live

@@ -1,0 +1,8 @@
+vispera-declarations-v1
+gate {"gate_id":"bca.d-1","lead_days":1,"time":"09:00","tz":"America/Tijuana"}
+gate {"gate_id":"sin.d-1","lead_days":1,"time":"09:00","tz":"America/Mexico_City"}
+gate {"gate_id":"sin.d-2","lead_days":2,"time":"19:00","tz":"America/Mexico_City"}
+series {"forecast_format":"vispera-forecast-v3","gate_id":"bca.d-1","series_id":"example.mx.prices-mda.bca.zona.tijuana.pnd.d-1","start_date":"2026-12-24","units":"MXN/MWh"}
+series {"forecast_format":"vispera-forecast-v3","gate_id":"sin.d-2","series_id":"example.mx.prices-mda.sin.zona.monterrey.pnd.d-2","start_date":"2026-12-24","units":"MXN/MWh"}
+series {"gate_id":"sin.d-1","series_id":"example.planta-0a1b2c3d.serie-00000001","start_date":"2026-12-24","terms_sha256":"fc54c5707a5006e0017c0a36035b24c53ee018b110bdb5885f21f80e8434b12c"}
+series {"gate_id":"sin.d-1","series_id":"example.planta-0a1b2c3d.serie-00000002","start_date":"2026-12-24","terms_sha256":"6cbffbd58a8e51ed2080552b5d82f0085b275f8b9f4fe0879c4bd42f3e72bfae"}

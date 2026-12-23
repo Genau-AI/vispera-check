@@ -1,0 +1,5 @@
+vispera-gate-v1
+gate_id=bca.d-1
+gate=2026-12-24T09:00-08:00
+deadline=2026-12-24T09:00-08:00
+example.mx.prices-mda.bca.zona.tijuana.pnd.d-1 2026-12-25 forecast 68d9d466a2c9c662cbd10b927af54a14a1a4d1e6bd5ec9d24b3c003c5e1e5936

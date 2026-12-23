@@ -1,0 +1,12 @@
+[
+  {
+    "series_id": "example.planta-0a1b2c3d.serie-00000001",
+    "terms": "{\"gate_id\":\"sin.d-1\",\"horizon\":\"d-1\",\"kind\":\"battery-plan\",\"series_id\":\"example.planta-0a1b2c3d.serie-00000001\",\"start_date\":\"2026-12-24\"}",
+    "salt_hex": "581799e9634e2298187e89b805033f87b458a72dc5d4ac6f873f6c1e7a27fb7b"
+  },
+  {
+    "series_id": "example.planta-0a1b2c3d.serie-00000002",
+    "terms": "{\"gate_id\":\"sin.d-1\",\"horizon\":\"d-1\",\"kind\":\"order-file\",\"series_id\":\"example.planta-0a1b2c3d.serie-00000002\",\"start_date\":\"2026-12-24\"}",
+    "salt_hex": "4cf8d11a7410a1c6343daef6bab97b9a6b046f6aa8193a91683e599a0e4e2cd3"
+  }
+]
